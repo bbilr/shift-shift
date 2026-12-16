@@ -1,8 +1,18 @@
 # ShiftDi (ชิฟต์ดิ)
 
-พิมพ์ผิดแป้นไทย–อังกฤษแล้วไม่อยากพิมพ์ใหม่ใช่ไหม ชิฟต์ดิเตือนเมื่อมีแนวโน้มว่าพิมพ์ผิดแป้น คุณเลือกแก้ด้วยการแตะ **Shift (ปุ่มยกแคร่) สองครั้ง** หรือกด **แก้** บนการ์ดคำแนะนำ
+เคยพิมพ์ไปตั้งยาวแล้วเพิ่งรู้ว่าลืมเปลี่ยนภาษาไหม
 
-**[ดาวน์โหลดชิฟต์ดิ รุ่นทดลองที่ 3 สำหรับวินโดวส์ 64 บิต](https://github.com/bbilr/shift-shift/releases/download/v0.3.0-beta.3/ShiftDi-beta3-win-x64.zip)** · [ตรวจไฟล์](https://github.com/bbilr/shift-shift/releases/download/v0.3.0-beta.3/SHA256SUMS.txt) · [รายละเอียดรุ่น](https://github.com/bbilr/shift-shift/releases/tag/v0.3.0-beta.3)
+ชิฟต์ดิช่วยแก้ข้อความที่พิมพ์ผิดภาษาโดยไม่ต้องลบแล้วพิมพ์ใหม่ แค่กด Shift สองครั้งติดกัน
+
+```
+l;ylfu8iy[ → สวัสดีครับ
+```
+
+ระหว่างพิมพ์ ถ้าโปรแกรมพบว่าคุณอาจพิมพ์ผิดภาษา จะมีคำแนะนำขึ้นมาให้เลือกแก้ จะกดปุ่มลัดหรือคลิกแก้ก็ได้ โปรแกรมจะไม่เปลี่ยนข้อความเอง
+
+ทำงานอยู่ข้างนาฬิกา ใช้ได้โดยไม่ต้องต่ออินเทอร์เน็ต และเลือกปิดการทำงานเฉพาะบางแอปได้
+
+**[ดาวน์โหลดสำหรับวินโดวส์ 64 บิต](https://github.com/bbilr/shift-shift/releases/download/v0.3.0-beta.3/ShiftDi-beta3-win-x64.zip)** · [ตรวจไฟล์](https://github.com/bbilr/shift-shift/releases/download/v0.3.0-beta.3/SHA256SUMS.txt) · [รายละเอียดรุ่น](https://github.com/bbilr/shift-shift/releases/tag/v0.3.0-beta.3)
 
 ## เริ่มใช้
 
